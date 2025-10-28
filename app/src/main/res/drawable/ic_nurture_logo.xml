@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- Simple, clear leaf shape -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M50,15 L30,35 L50,75 L70,35 L50,15 Z"/>
+    
+    <!-- Simple vein line from bottom to top -->
+    <path
+        android:strokeColor="#047857"
+        android:strokeWidth="3"
+        android:pathData="M50,20 L50,70"/>
+    
+    <!-- Simple side veins -->
+    <path
+        android:strokeColor="#059669"
+        android:strokeWidth="2"
+        android:pathData="M50,30 L40,40"/>
+    <path
+        android:strokeColor="#059669"
+        android:strokeWidth="2"
+        android:pathData="M50,30 L60,40"/>
+    <path
+        android:strokeColor="#059669"
+        android:strokeWidth="2"
+        android:pathData="M50,45 L38,55"/>
+    <path
+        android:strokeColor="#059669"
+        android:strokeWidth="2"
+        android:pathData="M50,45 L62,55"/>
+</vector>

@@ -1,0 +1,142 @@
+[
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_eco_dashboard.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_eco_dashboard.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_circle_bg_yellow.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/circle_bg_yellow.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_gradient_eco_card.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/gradient_eco_card.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_edit_expense.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_edit_expense.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_ic_leaf_large.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/ic_leaf_large.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_ic_nurture_logo.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/ic_nurture_logo.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/menu_menu_expenses.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/menu/menu_expenses.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_add_expense.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_button_primary_green.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/button_primary_green.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_circle_bg_orange.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/circle_bg_orange.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_circle_green_bg.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/circle_green_bg.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_view_expenses.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_view_expenses.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_dot_active.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/dot_active.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_edittext_modern.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/edittext_modern.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_onboarding.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_button_outline_green.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/button_outline_green.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_challenges.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_challenges.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_edittext_background.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/edittext_background.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_sign_up.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_sign_up.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_circle_bg_teal.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/circle_bg_teal.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_button_gradient_green.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/button_gradient_green.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_insights.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_insights.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_item_expense.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_ic_leaf.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/ic_leaf.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_circle_bg_green.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/circle_bg_green.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_circle_profile_background.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/circle_profile_background.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_gradient_background.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/gradient_background.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_dot_inactive.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/dot_inactive.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_add_income.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_add_income.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_sign_in.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/drawable_onboarding_gradient.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/drawable/onboarding_gradient.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_item_challenge.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/item_challenge.xml"
+    },
+    {
+        "merged": "com.nurturesmartspending.app-debug-32:/layout_activity_budget.xml.flat",
+        "source": "com.nurturesmartspending.app-main-34:/layout/activity_budget.xml"
+    }
+]

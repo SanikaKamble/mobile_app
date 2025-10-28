@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 20px; 
+            background: #f5f5f5; 
+        }
+        .container { 
+            background: white; 
+            padding: 20px; 
+            border-radius: 10px; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+        }
+        h2 { 
+            color: #4CAF50; 
+            margin-bottom: 20px; 
+        }
+        .category { 
+            margin: 15px 0; 
+        }
+        .category-name { 
+            font-weight: bold; 
+            color: #333; 
+            margin-bottom: 5px; 
+        }
+        .bar-container { 
+            background: #e0e0e0; 
+            border-radius: 10px; 
+            overflow: hidden; 
+            height: 30px; 
+        }
+        .bar { 
+            background: linear-gradient(90deg, #4CAF50, #8BC34A); 
+            height: 100%; 
+            border-radius: 10px; 
+            transition: width 0.5s ease; 
+        }
+        .amount { 
+            float: right; 
+            font-weight: bold; 
+            color: #4CAF50; 
+        }
+        .summary { 
+            background: #E8F5E9; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin-top: 20px; 
+        }
+        .summary-item { 
+            padding: 5px 0; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>💰 Spending Insights</h2>
+        {CATEGORIES_HERE}
+        <div class="summary">
+            <h3 style="margin-top: 0; color: #2E7D32;">Summary</h3>
+            <div class="summary-item">Total Expenses: ${TOTAL_EXPENSES}</div>
+            <div class="summary-item">Categories: ${CATEGORY_COUNT}</div>
+        </div>
+    </div>
+</body>
+</html>
